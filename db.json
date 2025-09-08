@@ -1,0 +1,88 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Shrika",
+      "age": 19,
+      "city": "Coimbatore"
+    },
+    {
+      "id": 2,
+      "name": "Bhrithika",
+      "age": 13,
+      "city": "Kovilpalayam"
+    },
+    {
+      "id": 3,
+      "name": "Thangamani",
+      "age": 39,
+      "city": "Periyanayakanpalayam"
+    },
+    {
+      "id": 4,
+      "name": "Senthilkumar",
+      "age": 49,
+      "city": "Allampalayam"
+    },
+    {
+      "id": 5,
+      "name": "Sumita",
+      "age": 22,
+      "city": "Tirupur"
+    },
+    {
+      "id": 6,
+      "name": "Elakiya",
+      "age": 30,
+      "city": "Annur"
+    },
+    {
+      "id": 7,
+      "name": "Rithika",
+      "age": 25,
+      "city": "Thennampalayam"
+    },
+    {
+      "id": 8,
+      "name": "Suja",
+      "age": 19,
+      "city": "Tenkasi"
+    },
+    {
+      "id": 9,
+      "name": " MadhuShree",
+      "age": 27,
+      "city": "alangombu"
+    },
+    {
+      "id": 10,
+      "name": "DhiyaDharani",
+      "age": 5,
+      "city": "Thodampalayam"
+    },
+    {
+      "id": 11,
+      "name": "Kiruthika",
+      "age": 50,
+      "city": "Thanjavur"
+    },
+    {
+      "id": 12,
+      "name": "Mohana",
+      "age": 25,
+      "city": "Annur"
+    },
+    {
+      "id": 13,
+      "name": "Kavi",
+      "age": 27,
+      "city": "Chennai"
+    },
+    {
+      "id": 14,
+      "name": "Subash",
+      "age": 29,
+      "city": "Oddanchatram"
+    }
+  ]
+}
